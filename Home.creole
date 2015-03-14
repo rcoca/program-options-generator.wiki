@@ -1,5 +1,3 @@
-#summary Description
-
 = Introduction =
 
 Python script uses Config parser to guess variable types and then produces c++ code that parses that config files. C++ code is based on boost::program_options.
